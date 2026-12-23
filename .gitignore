@@ -1,0 +1,10 @@
+csrc/
+simv
+simv.daidir/
+DVEfiles/
+ucli.key
+*.vpd
+*.fsdb
+*.log
+*.vcd
+*.vcd.gz
